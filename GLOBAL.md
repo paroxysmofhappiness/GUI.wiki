@@ -54,6 +54,10 @@ if ipairs has value
 
 if pairs has value 
 
+**swapElements(table, keyfrom, keyto)**
+
+swap elements in table
+
 **Length (table)**
 
 return count of elements in table
