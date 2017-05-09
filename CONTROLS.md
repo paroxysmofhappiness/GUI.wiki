@@ -13,6 +13,7 @@ GUI.AddMenuItem(SE.Identity, SE.Identity .. "textbox", SE.Locale["textbox"], GUI
 **ImageBox(script_identity, control_identity, name, type, max_selected_item, image_table, image_path, replace, size_x, size_y, callback_action)**
 
 By default - draw hero list table, with 1 max selected item
+Also you can send image_table with array like { ["key"] = "iconpath" }, and in image_path "" value (not nil) in this case image_path will be selected from image_table.
 
 ```lua
 GUI.AddMenuItem(SE.Identity, SE.Identity .. "heroes", SE.Locale["select"], GUI.MenuType.ImageBox, 2, nil, nil, nil, nil, nil, UpdateHeroesList)
@@ -43,6 +44,7 @@ GUI.AddMenuItem(SE.Identity, SE.Identity .. "slider", SE.Locale["slider"], GUI.M
 ```
 
 **OrderBox(script_identity, control_identity, name, type, image_table, image_path, replace, size_x, size_y, callback_action)**
+Also you can send image_table with array like { ["key"] = "iconpath" }, and in image_path "" value (not nil) in this case image_path will be selected from image_table.
 
 ```lua
 GUI.AddMenuItem(SE.Identity, SE.Identity .. "orderheroes", SE.Locale["orderbox"], GUI.MenuType.OrderBox, nil, nil, nil, nil, nil, UpdateHeroesList)
