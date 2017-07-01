@@ -5,6 +5,18 @@ With this function, we can initialize our script in GUI system.
 ```lua
 GUI.Initialize(RubickAS.Identity, GUI.Category.Heroes, "Rubick Auto Steal", "Steal abilitys", "paroxysm", "npc_dota_hero_rubick")
 ```
+In version 170702 or newest we can initialize GUI like that:
+```lua
+	local GUI_Object = {}
+	GUI_Object["perfect_name"] = 'Name'
+	GUI_Object["perfect_desc"] = 'Description'
+	GUI_Object["perfect_author"] = 'Author'
+	GUI_Object["perfect_version"] = 170702 -- used for version check, write 0 for any version
+	-- GUI_Object["hero"] = GUI.HeroesList['npc_dota_hero_tiny'] -- only when you initiate in hero cat
+	GUI_Object["category"] = GUI.Category.General
+	GUI.Initialize(NTC.Identity, GUI_Object)
+```
+
 
 **GUI.Exist(identity)**
 
