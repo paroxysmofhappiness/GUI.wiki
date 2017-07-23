@@ -10,10 +10,11 @@ GUI.AddMenuItem(SE.Identity, SE.Identity .. "enabled", SE.Locale["enabled"], GUI
 GUI.AddMenuItem(SE.Identity, SE.Identity .. "textbox", SE.Locale["textbox"], GUI.MenuType.TextBox, "Default Value")
 ```
 
-**ImageBox(script_identity, control_identity, name, type, max_selected_item, image_table, image_path, replace, size_x, size_y, callback_action)**
+**ImageBox(script_identity, control_identity, name, type, max_selected_item, image_table, image_path, replace, size_x, size_y, callback_action, in_row)**
 
 By default - draw hero list table, with 1 max selected item
 Also you can send image_table with array like { ["key"] = "iconpath" }, and in image_path "" value (not nil) in this case image_path will be selected from image_table.
+in_row - means how much element will be displayed in a row.
 
 ```lua
 GUI.AddMenuItem(SE.Identity, SE.Identity .. "heroes", SE.Locale["select"], GUI.MenuType.ImageBox, 2, nil, nil, nil, nil, nil, UpdateHeroesList)
