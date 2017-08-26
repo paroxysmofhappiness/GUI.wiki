@@ -79,3 +79,17 @@ return count of elements in table
 return color from hex code
 
 `	Renderer.SetDrawColor(hex2rgb("#273142"))`
+
+**spairs(table, sort function)**
+
+return sorted array
+
+`	for k, v in spairs(temp_table, function(t,a,b) return string.lower(t[a]["perfect_name"]) < string.lower(t[b]["perfect_name"]) end) do `
+
+**trim(value)**
+
+trimming string from start/end
+
+`	trim(" hello ") `
+
+return "hello"
