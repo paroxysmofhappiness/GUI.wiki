@@ -1,1 +1,0 @@
-To add your theme to the script - you should redraw the images from the folder /images/default/ to your taste, without changing the size of the elements and their logical part. Next, send me a PM archive with images and the title of your theme, if after the tests everything will be OK, then in the next update theme will appear in GUI.
